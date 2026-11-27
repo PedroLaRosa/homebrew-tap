@@ -5,23 +5,23 @@ class Tabsmith < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/PedroLaRosa/tabsmith/releases/download/v1.0.2/tabsmith-darwin-arm64"
-      sha256 "3a791451df97af57a98eb7685bb0057041956525f435da8b4fba40ab9af72ef2"
+      url "https://github.com/PedroLaRosa/tabsmith/releases/download/v1.1.0/tabsmith-darwin-arm64"
+      sha256 "02c41cd0c240680d9143a4089c0d50437dd9bd82aa44414b51db8ef9f6478a51"
     end
     on_intel do
-      url "https://github.com/PedroLaRosa/tabsmith/releases/download/v1.0.2/tabsmith-darwin-x64"
-      sha256 "e6dea54109a4a352f935473c32880eb2b57d41323ea41553bc38c74a71075a9e"
+      url "https://github.com/PedroLaRosa/tabsmith/releases/download/v1.1.0/tabsmith-darwin-x64"
+      sha256 "2547200ab93343cf503044763aaff5b7b4efa51d18cb0a2617778f2ca8007461"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/PedroLaRosa/tabsmith/releases/download/v1.0.2/tabsmith-linux-arm64"
-      sha256 "35a1db35e6dadc31d0a31825d6380724c0523319bc9bd0063f1a9f01ae9c5503"
+      url "https://github.com/PedroLaRosa/tabsmith/releases/download/v1.1.0/tabsmith-linux-arm64"
+      sha256 "5976799c9ad2638e9fb59f1598a6e9781c63ad1c5d631fad3abca869fc301bd4"
     end
     on_intel do
-      url "https://github.com/PedroLaRosa/tabsmith/releases/download/v1.0.2/tabsmith-linux-x64"
-      sha256 "4496b10de228b98dc98418fa83176a85eade771d972b2f0d312bdcc9d8208ac5"
+      url "https://github.com/PedroLaRosa/tabsmith/releases/download/v1.1.0/tabsmith-linux-x64"
+      sha256 "63b16a178e98d22a5944883fc254fc17047cabc5977bdca735aa7df1aa966d73"
     end
   end
 
